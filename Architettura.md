@@ -4,7 +4,7 @@ I due sistemi sono microservizi Spring e comunicano tra loro tramite richieste H
 
 Il servizio SP possiede un database In-Memory H2 per persistere i dati relativi alle Pratiche e ai loro stati.
 
-Il servizio SE contiene il layer di autenticazione utente e il controllo delle credenziali.
+Il servizio SE contiene il layer di autenticazione/autorizzazione utenti.
 
 Entrambi i servizi possiedono producer e consumer per la comunicazione tramite Kafka.
 
