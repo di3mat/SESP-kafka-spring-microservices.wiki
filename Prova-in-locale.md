@@ -16,9 +16,9 @@ Le credenziali di accesso sono:
 * username: spuser
 * password: sppsw
 
-## API 
+## SE
 
-### SE
+### Autenticazione e Autorizzazione
 
 Sono presenti due tipi di utente all'interno configurati nome/password:
 
@@ -26,6 +26,8 @@ Sono presenti due tipi di utente all'interno configurati nome/password:
 * nome: ADMIN password: ADMIN
 
 I diritti di scrittura sono solo per l'utente ADMIN.
+
+### API
 
 Il Servizio Esterno espone 4 API all'utente:
 
@@ -68,7 +70,9 @@ Response: file PDF della pratica richiesta (se trovata)
 ***
 
 
-### SP
+## SP
+
+### API
 
 Il Servizio Gestione Pratiche espone 1 API all'utente:
 
