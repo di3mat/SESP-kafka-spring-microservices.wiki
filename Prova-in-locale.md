@@ -12,6 +12,10 @@ Il servizio SP contiene al suo interno un database In-Memory H2. E' quindi prese
 
 [http://localhost:8082/sp/h2-console/](http://localhost:8082/sp/h2-console/)
 
+Le credenziali di accesso sono:
+    username: spuser
+    password: sppsw
+
 ## API 
 
 ### SE
