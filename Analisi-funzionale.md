@@ -1,7 +1,7 @@
 ## Panoramica generale
 Il progetto è un CRUD fatto sull'entità **Pratica** dove le richieste di operazioni avvengono in parallelo includendo diversi servizi esterni per il completamento.
 
-Il sistema deve quindi poter far fronte a insiemi di richieste in parallelo per l'aggiornamento delle Pratiche.
+E' quindi presente un servizio che espone delle API all'utente e un servizio centrale che riunisce le richieste e persiste i dati.
 
 ## Pratica
 
