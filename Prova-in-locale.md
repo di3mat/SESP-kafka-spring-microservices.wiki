@@ -20,6 +20,13 @@ Le credenziali di accesso sono:
 
 ### SE
 
+Sono presenti due tipi di utente all'interno configurati nome/password:
+
+* USER/USER
+* ADMIN/ADMIN
+
+I diritti di scrittura sono solo per l'utente ADMIN.
+
 Il Servizio Esterno espone 4 API all'utente:
 
 * POST /se/v1/pratica/new** : crea Pratica. Il body contiene le seguenti informazioni
