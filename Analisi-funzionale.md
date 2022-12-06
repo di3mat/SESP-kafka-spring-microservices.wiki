@@ -1,6 +1,9 @@
-## Pratica
-
+## Panoramica generale
 Il progetto è un CRUD fatto sull'entità **Pratica** dove le richieste di operazioni avvengono in parallelo includendo diversi servizi esterni per il completamento.
+
+Il sistema deve quindi poter far fronte a insiemi di richieste in parallelo per l'aggiornamento delle Pratiche.
+
+## Pratica
 
 L'oggetto Pratica si compone dei seguenti campi:
 * Codice univoco pratica (idPratica)
@@ -30,3 +33,5 @@ Le operazioni che l'utente può svolgere sulle pratiche sono:
 
 * **Download file associato alla pratica** : per questa operazione è richiesto l'invio del codice univoco. Se non è specificato, la richiesta viene rifiutata e notificato all'utente.
 
+## NOTIFICHE
+Il sistema ha una procedura di notifica per avvisare gli utenti quando una pratica aggiorna il suo stato.
