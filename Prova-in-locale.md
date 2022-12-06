@@ -6,6 +6,12 @@ Il progetto si compone di un MonoRepository GIT. Una volta scaricato il progetto
 
 Se si utilizza Postman per l'invio di richieste, all'interno del progetto è presente una collection "SESP.postman_collection.json" importabile in postman, con all'interno le richieste già configurate con utente/password e dati richiesti per ogni API.
 
+### H2
+
+Il servizio SP contiene al suo interno un database In-Memory H2. E' quindi presente un endpoint che punta all'interfaccia grafica di H2:
+
+[http://localhost:8082/sp/h2-console/](http://localhost:8082/sp/h2-console/)
+
 ## API 
 
 ### SE
