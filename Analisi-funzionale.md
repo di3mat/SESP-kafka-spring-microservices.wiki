@@ -21,6 +21,8 @@ La pratica ha un ciclo di vita che attraversa 3 stati (in ordine):
 L'utente può aggiornare i dati relativi alla pratica solo quando essa si trova in stato "Creata".
 L'aggiornamento dello stato della pratica avviene tramite servizi esterni e non è aggiornabile dall'utente. Resta comunque un informazione nota che può essere visionata.
 
+Il sistema ha una procedura di notifica che avvisa gli utenti ogni qual volta una pratica progredisce nel ciclo di vita.
+
 ## Operazioni 
 
 Le operazioni che l'utente può svolgere sulle pratiche sono:
@@ -32,6 +34,3 @@ Le operazioni che l'utente può svolgere sulle pratiche sono:
 * **Richiesta informazioni Pratica** : oltre ai campi sopra citati, si aggiungono: il nome dell'utente che ha richiesto la creazione della pratica e lo stato corrente della pratica.
 
 * **Download file associato alla pratica** : per questa operazione è richiesto l'invio del codice univoco. Se non è specificato, la richiesta viene rifiutata e notificato all'utente.
-
-## NOTIFICHE
-Il sistema ha una procedura di notifica che avvisa gli utenti ogni qual volta una pratica progredisce nel ciclo di vita.
