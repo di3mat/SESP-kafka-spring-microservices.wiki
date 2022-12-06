@@ -14,6 +14,8 @@ Entrambi i servizi possiedono producer e consumer per la comunicazione tramite K
 
 ## SE (Servizio Esterno)
 
+### API
+
 Il Servizio Esterno si compone di un progetto Spring Boot che espone 4 API all'utente:
 
 * POST /se/v1/pratica/new** : crea Pratica. Il body contiene le seguenti informazioni
@@ -36,3 +38,7 @@ Il Servizio Esterno si compone di un progetto Spring Boot che espone 4 API all'u
 
 * GET /se/v1/pratica/file/** : documento Pratica. Il body contiene le seguenti informazioni
 > * idPratica - obbligatorio
+
+### Security
+
+Il sistema esterno è coperto da autenticazione con password criptata tramite BCryptEncoder. Contiene un InMemoryUserDetailsManager con all'interno due utenti: ADMIN e USER. Soltanto l'utente ADMIN è abilitato ad accedere alle API HTTP:POST.
