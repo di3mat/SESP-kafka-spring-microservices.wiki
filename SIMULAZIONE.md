@@ -5,25 +5,29 @@
 Il Servizio Esterno si compone di un progetto Spring Boot che espone 4 API all'utente:
 
 * POST /se/v1/pratica/new** : crea Pratica. Il body contiene le seguenti informazioni
-> * name - obbligatorio
-> * surname - obbligatorio
-> * dateOfBirth - obbligatorio
-> * taxCode - obbligatorio
-> * file - obbligatorio
+> * name - text-  obbligatorio
+> * surname - text- obbligatorio
+> * dateOfBirth - text- obbligatorio
+> * taxCode - text - obbligatorio
+> * file - file PDF - obbligatorio
+Response: id pratica
 
 * POST /se/v1/pratica/update** : aggiorna Pratica. Il body contiene le seguenti informazioni
 > * idPratica - obbligatorio
-> * name - facoltativo
-> * surname - facoltativo
-> * dateOfBirth - facoltativo
-> * taxCode - facoltativo
-> * file - facoltativo
+> * name -text- facoltativo
+> * surname - text-  facoltativo
+> * dateOfBirth - text - facoltativo
+> * taxCode - text - facoltativo
+> * file - file PDF - facoltativo
+Response: id pratica
 
 * GET /se/v1/pratica/** : mostra Pratica. Il body contiene le seguenti informazioni
 > * idPratica - obbligatorio
+Response: JSON contenente le informazioni della Pratica richiesta (se trovata)
 
 * GET /se/v1/pratica/file/** : documento Pratica. Il body contiene le seguenti informazioni
 > * idPratica - obbligatorio
+Response: file PDF della pratica richiesta (se trovata)
 
 ## SP (Sistema Gestione Pratiche)
 
