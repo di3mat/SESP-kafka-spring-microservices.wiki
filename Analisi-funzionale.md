@@ -21,5 +21,9 @@ L'aggiornamento dello stato della pratica avviene tramite servizi esterni e non 
 ## Operazioni 
 
 Le operazioni che l'utente può svolgere sulle pratiche sono:
-* Creazione di una nuova Pratica. I campi sono tutti obbligatori. L'utente riceverà un messaggio con la lista dei campi mancanti nel caso la richiesta sia incompleta (quindi rifiutata). Nel caso l'operazione sia andata a buon fine, l'utente riceverà il codice univoco generato così da renderla rintracciabile.
-* Aggiornamento di una Pratica. Nel caso di aggiornamento, l'unico dato obbligatorio è il codice univoco della Pratica. Se non specificato, la richiesta viene rifiutata e notificato all'utente.
+
+* **Creazione di una nuova Pratica**: I campi sono tutti obbligatori. L'utente riceverà un messaggio con la lista dei campi mancanti nel caso la richiesta sia incompleta (quindi rifiutata). Nel caso l'operazione sia andata a buon fine, l'utente riceverà il codice univoco generato così da renderla rintracciabile.
+
+* **Aggiornamento di una Pratica**: Nel caso di aggiornamento, l'unico dato obbligatorio è il codice univoco della Pratica. Se non specificato, la richiesta viene rifiutata e notificato all'utente.
+
+* **Richiesta informazioni Pratica** : oltre ai campi sopra citati, si aggiungono: il nome dell'utente che ha richiesto la creazione della pratica e lo stato corrente della pratica.
