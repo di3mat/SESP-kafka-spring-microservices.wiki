@@ -1,3 +1,7 @@
+## Requisiti
+
+Il progetto si compone di un MonoRepository GIT. Una volta scaricato il progetto e avviato i servizi è necessario avere un server Kafka in esecuzione, esposto sulla porta 9092 in locale.
+
 ## API 
 
 ### SE
