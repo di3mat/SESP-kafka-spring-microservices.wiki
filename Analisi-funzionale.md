@@ -29,3 +29,4 @@ Le operazioni che l'utente può svolgere sulle pratiche sono:
 * **Richiesta informazioni Pratica** : oltre ai campi sopra citati, si aggiungono: il nome dell'utente che ha richiesto la creazione della pratica e lo stato corrente della pratica.
 
 * **Download file associato alla pratica** : per questa operazione è richiesto l'invio del codice univoco. Se non è specificato, la richiesta viene rifiutata e notificato all'utente.
+
