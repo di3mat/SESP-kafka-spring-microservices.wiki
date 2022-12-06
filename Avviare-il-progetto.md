@@ -1,6 +1,8 @@
-## Avviare il progetto
+## Requisiti
 
-Il progetto si compone di un MonoRepository GIT. Una volta scaricato il progetto e avviato i servizi è necessario avere un server Kafka in esecuzione, esposto sulla porta 9092 in locale.
+1. Scaricare il progetto
+2. Compilare ed avviare i progetti SE e SP
+3. Avere un server Kafka in ascolto sulla porta 9092
 
 ### Postman
 
