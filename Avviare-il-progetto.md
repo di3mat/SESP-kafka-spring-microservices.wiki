@@ -1,4 +1,4 @@
-## Requisiti
+# Requisiti
 
 1. Scaricare il progetto
 2. Compilare ed avviare i progetti SE e SP
@@ -22,9 +22,7 @@ Le credenziali di accesso sono:
 * username: spuser
 * password: sppsw
 
-***
-
-## SE
+# SE
 
 ### Autenticazione e Autorizzazione
 
@@ -77,7 +75,7 @@ Response: file PDF della pratica richiesta (se trovata)
 
 ***
 
-## SP
+# SP
 
 ### API
 
