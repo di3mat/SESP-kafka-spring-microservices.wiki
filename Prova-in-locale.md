@@ -55,6 +55,6 @@ Response: file PDF della pratica richiesta (se trovata)
 
 Il Servizio Gestione Pratiche espone 1 API all'utente:
 
-* POST /se/v1/pratica/new** : crea Pratica. Il body contiene:
+* POST /se/v1/pratica/new** : promuovi Pratica allo stato successivo. Il body contiene:
 > * id - obbligatorio
 > * accepted - booleano obbligatorio per il passaggio allo stato finale
