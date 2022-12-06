@@ -4,7 +4,7 @@ Il progetto si compone di un MonoRepository GIT. Una volta scaricato il progetto
 
 ### Postman
 
-Se si utilizza Postman per l'invio di richieste, all'interno del progetto è presente una Collection Postman con all'interno le API già configurate con Autenticazione e dati richiesti.
+Se si utilizza Postman per l'invio di richieste, all'interno del progetto è presente una collection "postman-api" importabile in postman, con all'interno le richieste già configurate con utente/password e dati richiesti per ogni API.
 
 ## API 
 
