@@ -1,6 +1,6 @@
-## SE (Servizio Esterno)
+## API 
 
-### API
+### SE
 
 Il Servizio Esterno si compone di un progetto Spring Boot che espone 4 API all'utente:
 
@@ -43,7 +43,7 @@ Response: file PDF della pratica richiesta (se trovata)
 ***
 
 
-## SP (Sistema Gestione Pratiche)
+### SP
 
 Il Servizio Esterno si compone di un progetto Spring Boot che espone 1 API all'utente:
 
