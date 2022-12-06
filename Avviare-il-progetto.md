@@ -4,9 +4,13 @@
 2. Compilare ed avviare i progetti SE e SP
 3. Avere un server Kafka in ascolto sulla porta 9092
 
+***
+
 ### Postman
 
 Se si utilizza Postman per l'invio di richieste, all'interno del progetto è presente una collection "SESP.postman_collection.json" importabile in postman, con all'interno le richieste già configurate con utente/password e dati richiesti per ogni API.
+
+***
 
 ### H2
 
@@ -17,6 +21,8 @@ Il servizio SP contiene al suo interno un database In-Memory H2. E' quindi prese
 Le credenziali di accesso sono:
 * username: spuser
 * password: sppsw
+
+***
 
 ## SE
 
@@ -70,7 +76,6 @@ Response: JSON contenente le informazioni della Pratica richiesta (se trovata)
 Response: file PDF della pratica richiesta (se trovata)
 
 ***
-
 
 ## SP
 
