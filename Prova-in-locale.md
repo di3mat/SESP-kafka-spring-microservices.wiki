@@ -2,6 +2,10 @@
 
 Il progetto si compone di un MonoRepository GIT. Una volta scaricato il progetto e avviato i servizi è necessario avere un server Kafka in esecuzione, esposto sulla porta 9092 in locale.
 
+### Postman
+
+Se si utilizza Postman per l'invio di richieste, all'interno del progetto è presente una Collection Postman con all'interno le API già configurate con Autenticazione e dati richiesti.
+
 ## API 
 
 ### SE
