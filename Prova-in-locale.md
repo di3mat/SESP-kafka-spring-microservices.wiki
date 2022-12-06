@@ -10,7 +10,7 @@ Se si utilizza Postman per l'invio di richieste, all'interno del progetto è pre
 
 ### SE
 
-Il Servizio Esterno si compone di un progetto Spring Boot che espone 4 API all'utente:
+Il Servizio Esterno espone 4 API all'utente:
 
 * POST /se/v1/pratica/new** : crea Pratica. Il body contiene le seguenti informazioni
 > * name - text-  obbligatorio
@@ -53,7 +53,7 @@ Response: file PDF della pratica richiesta (se trovata)
 
 ### SP
 
-Il Servizio Esterno si compone di un progetto Spring Boot che espone 1 API all'utente:
+Il Servizio Gestione Pratiche espone 1 API all'utente:
 
 * POST /se/v1/pratica/new** : crea Pratica. Il body contiene:
 > * id - obbligatorio
