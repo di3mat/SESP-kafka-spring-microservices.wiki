@@ -27,3 +27,5 @@ Le operazioni che l'utente può svolgere sulle pratiche sono:
 * **Aggiornamento di una Pratica**: Nel caso di aggiornamento, l'unico dato obbligatorio è il codice univoco della Pratica. Se non specificato, la richiesta viene rifiutata e notificato all'utente.
 
 * **Richiesta informazioni Pratica** : oltre ai campi sopra citati, si aggiungono: il nome dell'utente che ha richiesto la creazione della pratica e lo stato corrente della pratica.
+
+* **Download file associato alla pratica** : per questa operazione è richiesto l'invio del codice univoco. Se non specificato, la richiesta viene rifiutata e notificato all'utente.
