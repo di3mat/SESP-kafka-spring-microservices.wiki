@@ -1,7 +1,7 @@
 ## Panoramica generale
 Il progetto è un CRUD fatto sull'entità **Pratica** dove le richieste di operazioni avvengono in parallelo includendo diversi servizi esterni per il completamento.
 
-E' quindi presente un servizio che espone delle API all'utente e un servizio centrale che raccoglie e reindirizza le richieste mantenendo la persistenza dei dati.
+La struttura funzionale è quindi suddivisa in due moduli: un servizio che espone delle API all'utente e un altro servizio che centralizza, raccoglie e reindirizza le richieste mantenendo la persistenza dei dati.
 
 ## Pratica
 
