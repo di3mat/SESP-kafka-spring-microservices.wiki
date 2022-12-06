@@ -1,5 +1,3 @@
-## Panoramica generale
-
 Un Sistema Esterno (**SE**) delega ad un Sistema Gestione Pratiche (**SP**) la creazione e il successivo ciclo di vita di una **Pratica**. 
 
 I due sistemi sono microservizi Spring e comunicano tra loro tramite richieste HTTP e code Kafka.
