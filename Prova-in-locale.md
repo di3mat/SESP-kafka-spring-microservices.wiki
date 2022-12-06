@@ -22,8 +22,8 @@ Le credenziali di accesso sono:
 
 Sono presenti due tipi di utente all'interno configurati nome/password:
 
-* USER/USER
-* ADMIN/ADMIN
+* nome: USER password: USER
+* nome: ADMIN password: ADMIN
 
 I diritti di scrittura sono solo per l'utente ADMIN.
 
