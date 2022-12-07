@@ -1,8 +1,9 @@
 # Requisiti
 
-1. Scaricare il progetto
-2. Compilare ed avviare i progetti SE e SP
-3. Avere un server Kafka in ascolto sulla porta 9092
+1. JDK 11
+2. Scaricare il progetto
+3. Compilare ed avviare i progetti SE e SP
+4. Avere un server Kafka in ascolto sulla porta 9092
 
 ### Postman
 
